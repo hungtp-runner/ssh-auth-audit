@@ -1,0 +1,8 @@
+{
+  "target": "server-01.lab.example.com",
+  "user": "auditor",
+  "client_host": "controller.lab.example.com",
+  "client_address": "192.0.2.10",
+  "server_address": "192.0.2.20",
+  "server_port": 22
+}

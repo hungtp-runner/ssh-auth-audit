@@ -1,0 +1,8 @@
+passwordauthentication no
+kbdinteractiveauthentication no
+pubkeyauthentication yes
+authenticationmethods publickey
+permitrootlogin no
+usepam yes
+gssapiauthentication no
+hostbasedauthentication no
